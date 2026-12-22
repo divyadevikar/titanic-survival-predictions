@@ -1,0 +1,117 @@
+# Titanic Survival Prediction Using Machine Learning
+
+## 1. Introduction
+
+The objective of this project was to develop a basic predictive machine learning model using the Titanic passenger dataset.
+
+The model predicts whether a passenger survived the Titanic disaster based on passenger characteristics such as age, gender, passenger class, fare and family information.
+
+## 2. Dataset Description
+
+Dataset: Titanic Dataset (Kaggle)
+
+Target Variable: Survived
+
+- 0 – Did not survive
+- 1 – Survived
+
+Selected Features:
+- Pclass
+- Sex
+- Age
+- SibSp
+- Parch
+- Fare
+- Embarked
+
+## 3. Tools and Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+## 4. Methodology
+
+### Data Loading and Exploration
+
+The Titanic dataset was imported using Pandas. Initial exploration was performed using head(), info(), describe() and isnull() to understand the dataset structure and identify missing values.
+
+### Data Preprocessing
+
+The following preprocessing techniques were applied:
+
+- Missing Age values were replaced using the median.
+- Missing Embarked values were replaced using the mode.
+- Categorical variables were converted into numerical features using one-hot encoding.
+- Unnecessary columns were removed from the dataset.
+
+### Feature Selection
+
+The independent variables were selected as input features, while Survived was selected as the target variable.
+
+### Train-Test Split
+
+The dataset was divided into:
+- 80% training data.
+- 20% testing data.
+
+A random state of 42 was used for reproducibility.
+
+### Feature Scaling
+
+StandardScaler was applied to standardize the numerical features.
+
+### Model Training
+
+Logistic Regression was selected as the classification algorithm.
+
+The model was trained using the training dataset and subsequently used to predict passenger survival on unseen testing data.
+
+## 5. Model Evaluation
+
+The model was evaluated using accuracy, precision, recall, F1-score and a confusion matrix.
+
+### Performance Results
+
+| Evaluation Metric | Result |
+|---|---:|
+| Accuracy | 80.45% |
+| Precision (Survived) | 79% |
+| Recall (Survived) | 67% |
+| F1-Score (Survived) | 72% |
+| Weighted F1-Score | 80% |
+
+### Confusion Matrix Results
+
+| Category | Predictions |
+|---|---:|
+| True Negative | 98 |
+| False Positive | 12 |
+| False Negative | 23 |
+| True Positive | 46 |
+
+## 6. Observations
+
+The Logistic Regression model achieved an accuracy of 80.45%, demonstrating reasonable predictive performance.
+
+The model performed better in identifying passengers who did not survive than passengers who survived.
+
+The recall for the survival class was approximately 67%, indicating that some actual survivors were incorrectly classified as non-survivors.
+
+## 7. Conclusion
+
+This project successfully demonstrated the implementation of a basic machine learning classification model using Scikit-learn.
+
+The Logistic Regression algorithm was able to predict Titanic passenger survival with an accuracy of 80.45%.
+
+The project provided practical experience in data exploration, data preprocessing, categorical encoding, feature scaling, model training and performance evaluation.
+
+Further improvements could be explored using Decision Tree, Random Forest and hyperparameter tuning techniques.
+
+## 8. Final Outcome
+
+A working Titanic Survival Prediction model was developed using Python and Scikit-learn. The model successfully demonstrated how machine learning can be applied to a real-world classification problem.
